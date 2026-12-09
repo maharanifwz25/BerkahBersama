@@ -40,3 +40,13 @@ VERSI FRONTEND STATIS (TANPA BACKEND)
 - Website ini dapat dijalankan dengan VS Code Live Server atau hosting statis; tidak membutuhkan PHP, database, maupun backend.
 - Untuk hosting, upload seluruh isi folder website ke public_html (atau document root hosting).
 - File .php yang masih ada hanya salinan kompatibilitas/arsip; tidak digunakan oleh navigasi website.
+
+
+OPTIMASI SEO DASAR (VERSI 1)
+- Ditambahkan title dan meta description unik untuk halaman utama.
+- Ditambahkan canonical URL yang konsisten dengan URL tanpa ekstensi .html.
+- Ditambahkan Open Graph metadata dasar.
+- Ditambahkan LocalBusiness JSON-LD pada halaman beranda menggunakan informasi kontak/alamat yang tersedia di file website.
+- Ditambahkan robots.txt dan sitemap.xml.
+- Tautan navigasi internal utama diarahkan ke URL bersih: /, /about, /katalog, /news, dan /contact.
+- Tidak ada perubahan desain/CSS utama.
