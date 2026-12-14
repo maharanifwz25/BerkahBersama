@@ -1,0 +1,22 @@
+PENGEMBANGAN SEO BERKAH BERSAMA
+
+Halaman baru:
+- https://alatpestaku.com/sewa-kursi-pesta
+- https://alatpestaku.com/sewa-meja-pesta
+- https://alatpestaku.com/sewa-tenda-pesta
+- https://alatpestaku.com/sewa-sarung-pita-kursi
+- https://alatpestaku.com/sewa-karpet-flooring
+- https://alatpestaku.com/sewa-dekorasi-pesta
+- https://alatpestaku.com/sewa-furniture-kantor
+
+Perubahan tambahan:
+- Memperluas copywriting Beranda agar menyebut cakupan Jabodetabek.
+- Menambahkan direktori tautan halaman layanan pada katalog.
+- Menambahkan URL halaman baru ke sitemap.xml.
+- Menambahkan style responsif untuk landing page kategori.
+
+Catatan sebelum publikasi:
+- Periksa kembali setiap foto dan kesesuaiannya dengan barang yang benar-benar tersedia.
+- Konfirmasikan cakupan pengiriman, stok, dan detail pemesanan melalui tim.
+- Jangan menambahkan harga atau spesifikasi yang belum dipastikan.
+- Setelah deploy, uji semua URL dan kirim ulang sitemap di Google Search Console.
