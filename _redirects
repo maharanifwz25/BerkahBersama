@@ -1,0 +1,18 @@
+# Canonical clean URLs
+/index.html / 301
+/about.html /about 301
+/katalog.html /katalog 301
+/news.html /news 301
+/contact.html /contact 301
+
+# Legacy pages consolidated into the current catalogue or news page
+/portfolio.html /katalog 301
+/furniture.html /katalog 301
+/event /katalog 301
+/event.html /katalog 301
+/event.php /katalog 301
+/product /katalog 301
+/product.html /katalog 301
+/product.php /katalog 301
+/news.php /news 301
+/index.php / 301

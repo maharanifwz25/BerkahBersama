@@ -1,0 +1,31 @@
+OPTIMASI SEO ALATPESTAKU.COM - 14 DESEMBER 2026
+
+Yang diperbarui:
+- Title dan meta description unik untuk halaman Beranda, Tentang Kami, Katalog, Berita, dan Kontak.
+- Canonical, Open Graph, Twitter Card, dan gambar preview sosial per halaman.
+- Structured data LocalBusiness pada beranda dengan area layanan Jabodetabek.
+- BreadcrumbList pada halaman internal.
+- Konten beranda dan katalog diperjelas dengan istilah layanan yang memang tersedia.
+- Alt text gambar katalog diperjelas dan gambar utama beranda diprioritaskan untuk dimuat.
+- Sitemap hanya memuat URL utama yang canonical dan indexable.
+- Redirect permanen untuk URL .html/.php dan halaman lama yang digabung ke katalog.
+- File _headers untuk cache aset dan header keamanan dasar Cloudflare Pages.
+
+WAJIB DIVERIFIKASI SEBELUM DEPLOY:
+1. Cocokkan alamat, nomor telepon, email, nama bisnis, dan area layanan dengan Google Business Profile.
+   Source code yang diberikan memuat alamat Jalan Citra Niaga Raya Blok AI No.3, Kemang Pratama, Bekasi Barat 17116;
+   nomor 0811 137 523 dan 0812 109 5678; email berkahbrsama@yahoo.co.id. Pastikan semuanya masih aktif dan benar.
+2. Pastikan cakupan layanan benar-benar mencakup Jakarta, Bogor, Depok, Tangerang, dan Bekasi.
+3. Pastikan klaim pelanggan/mitra dan foto dokumentasi memang benar dan boleh dipublikasikan.
+4. Structured data tidak menambahkan rating/review, harga, jam operasional, atau koordinat yang tidak tersedia.
+5. Redirect dari domain lama penyewaanalatpesta.com tidak dapat dibuat dari website baru. Redirect lintas domain hanya dapat dilakukan oleh pemilik/pengelola domain lama.
+
+SETELAH DEPLOY:
+- Buka https://alatpestaku.com/robots.txt dan https://alatpestaku.com/sitemap.xml.
+- Uji URL utama di Google Search Console > Inspeksi URL > Uji URL Aktif.
+- Minta pengindeksan ulang untuk beranda, katalog, tentang kami, dan kontak.
+- Kirim sitemap.xml di Search Console.
+- Pantau laporan Pengindeksan Halaman, Pengalaman, dan Performa selama beberapa minggu.
+- Jalankan PageSpeed Insights untuk mobile dan desktop.
+
+Catatan: optimasi teknis tidak menjamin peringkat pertama Google. Konten orisinal, ulasan pelanggan yang asli, konsistensi profil bisnis, tautan dari situs relevan, dan pengalaman pengguna tetap penting.
